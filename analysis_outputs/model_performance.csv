@@ -1,0 +1,6 @@
+Model,Task,Metric,Score
+Random Forest (Classification),Success Prediction,Accuracy,0.9039292326681753
+Gradient Boosting (Classification),Success Prediction,Accuracy,0.9063978605225262
+Random Forest (Regression),Funding Prediction,R² Score,0.9994777021187461
+Gradient Boosting (Regression),Funding Prediction,R² Score,0.9967676888325431
+Gradient Boosting (Multi-class),Outcome Prediction,Accuracy,0.8344640434192673
